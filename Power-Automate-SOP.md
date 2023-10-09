@@ -21,3 +21,10 @@ This step waits for the application to load, determined by the enabled state of 
 
 ***
 This step clicks a button on the application window that allows the user to select from a list of ArcGIS Pro projects.
+## Action 4: RUN SUBFLOW - Navigate to File
+![Action 4](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/1d1717a1-fabd-49d5-9500-377e531d110c)
+
+***
+This step selects the subflow 'Navigate to File' that locates the ArcGIS Pro Project within our file system. 
+### Navigate to Subflow
+![Overview](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/7b5df82d-9fab-407e-8f9d-cdd6537ef554)
