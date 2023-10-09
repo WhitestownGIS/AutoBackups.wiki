@@ -27,4 +27,5 @@ This step clicks a button on the application window that allows the user to sele
 ***
 This step selects the subflow 'Navigate to File' that locates the ArcGIS Pro Project within our file system. 
 ### Navigate to Subflow
+All actions in this subflow are set to double-click on the file tree item.
 ![Overview](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/7b5df82d-9fab-407e-8f9d-cdd6537ef554)
