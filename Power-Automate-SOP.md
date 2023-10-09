@@ -12,3 +12,8 @@ This flow has 15 total actions, and refers to two different subflows. It require
 ***
 
 This step locates the program we wish to run, and sets the working folder to our backup file destination. 
+## Action 2: WAIT FOR WINDOW CONTENT
+![image](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/d2f5be8d-70a9-4071-8c37-c1a1365f8fb2)
+
+***
+This step selects a button on the application window that allows the user to select from a list of ArcGIS Pro projects.
