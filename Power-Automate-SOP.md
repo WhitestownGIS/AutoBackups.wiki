@@ -1,6 +1,6 @@
 # Main Flow Overview
 
-> This Power Automate flow was created to save weekly backups of an online feature layer containing county parcel data. It runs an arcpy script within a python notebook, that saves the backup with the current date in the filename. The flow then saves the backup file to a shared OneDrive folder where all backups of this layer will be stored. This flow automatically runs at the same time every week by utilizing Windows Task Scheduler, and AutoIt. For documentation on this process, refer to LINK.
+> This Power Automate flow was created to save weekly backups of an online feature layer containing county parcel data. It runs an arcpy script within a python notebook, that saves the backup with the current date in the filename. The flow then saves the backup file to a shared OneDrive folder where all backups of this layer will be stored. This flow automatically runs at the same time every week by utilizing Windows Task Scheduler, and AutoIt. For documentation on this process, refer to 
 ![image](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/a8fb1a23-6517-4cb8-b750-b81213b11c56)
 
 ***
