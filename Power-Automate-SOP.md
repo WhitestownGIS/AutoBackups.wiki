@@ -6,3 +6,4 @@ This flow has 15 total actions, and refers to two different subflows. It require
 
 ## Action 1: RUN APPLICATION
 ![image](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/fb089afe-3fb8-44a9-9951-26a140fcd120)
+This step locates the program we wish to run, and sets the working folder to our backup file destination. 
