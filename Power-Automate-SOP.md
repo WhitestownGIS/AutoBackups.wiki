@@ -2,7 +2,7 @@
 ![image](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/a8fb1a23-6517-4cb8-b750-b81213b11c56)
 
 ***
-This flow has 15 total actions, and refers to two different subflows. It requires the ArcGIS Pro application and File Explorer. 
+This flow has 15 total actions, and refers to two different subflows. It requires the ArcGIS Pro application and Windows File Explorer. 
 
 
 ## Action 1: RUN APPLICATION
@@ -83,4 +83,5 @@ This step closes the ArcGIS Pro project window.
 ***
 This step selects the subflow 'Save Layer to Onedrive' that copies our backup file to another location within a shared OneDrive.  
 ### Save Layer to OneDrive
+This subflow opens file explorer, and navigates to the local backup file we just created. Next, it copies the backup file to a new location in a shared OneDrive folder and closes the file explorer window. 
 ![Overview](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/bd44a20d-00d9-45ee-bde2-85737b4312f0)
