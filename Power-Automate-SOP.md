@@ -26,7 +26,7 @@ This step clicks a button on the application window that allows the user to sele
 
 ***
 This step selects the subflow 'Navigate to File' that locates the ArcGIS Pro Project within our file system. 
-### Navigate to Subflow
+### Navigate to File
 All actions in this subflow are set to double-click on the file tree item. This subflow will be dependent on wherever your ArcGIS Pro project is stored. ***Note the 'Exit Subflow' action that returns us to the main flow.**
 ![Overview](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/7b5df82d-9fab-407e-8f9d-cdd6537ef554)
 ## Action 5: CLICK IU ELEMENT IN WINDOW
@@ -82,3 +82,5 @@ This step closes the ArcGIS Pro project window.
 ![Action15](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/3da39316-69ae-44cf-b49c-eacb0ea00c32)
 ***
 This step selects the subflow 'Save Layer to Onedrive' that copies our backup file to another location within a shared OneDrive.  
+### Save Layer to OneDrive
+![Overview](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/bd44a20d-00d9-45ee-bde2-85737b4312f0)
