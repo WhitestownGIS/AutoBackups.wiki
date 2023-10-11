@@ -4,7 +4,6 @@
 
 We utilize two copies of this flow, with slight modifications based on the backup frequency. The weekly and monthly flow have all the same steps, but they point to their respective folders and online layers. This step-by-step description will break down the weekly backup flow, and requires the ArcGIS Pro and Windows File Explorer. 
 
-
 ## Action 1: RUN APPLICATION
 ![Action1](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/7d77d6ef-7e78-4260-ae13-5047fdb6c252)
 
