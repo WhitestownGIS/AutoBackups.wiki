@@ -66,7 +66,7 @@ This step runs the script in the python notebook, which saves a current version 
 ![Action11](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/dc6b440f-fec6-464f-bee7-bda117ed4a5e)
 
 ***
-This step confirms the script ran successfully before moving on, determined by the appearance of the word 'PARCELS'. Users will need to change the text to find depending what the first (or only) layer they are backing up. The print function in the script should not be changed. 
+This step confirms the script ran successfully, determined by the appearance of the text 'PARCELS'. Users will need to change the _text to find_ to the name of first (or only) layer they are backing up. The print function in the script should not be changed. 
 
 ## Action 12: CLICK UI ELEMENT IN WINDOW
 ![Action12](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/e25cd427-e039-4188-817a-2c4647d848e9)
