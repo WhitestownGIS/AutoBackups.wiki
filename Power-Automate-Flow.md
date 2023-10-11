@@ -56,7 +56,7 @@ This step selects the python notebook tab in the project.
 ![Action9](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/0f86b4a3-031a-425e-a3d7-cae22a53015a)
 
 ***
-This step waits for the python notebook to open, determined by the enabled state of the 'run' button. 
+This step waits for the python notebook to open, determined by the enabled state of the _run_ button. 
 ## Action 10: CLICK UI ELEMENT IN WINDOW
 ![Action10](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/62099076-1d55-4864-9a90-7a1f0bc68d5b)
 
@@ -78,13 +78,13 @@ This step saves the python notebook.
 ![Action13](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/78d3f5b3-e573-44a0-b7ad-068286af246d)
 
 ***
-This step selects the Project tab from ribbon.  
+This step selects the _Project_ tab from ribbon.  
 
 ## Action 14: CLICK UI ELEMENT IN WINDOW
 ![Action14](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/08676209-5445-4361-9cac-3886ea13fbd6)
 
 ***
-This step selects Save Project from the sidebar. 
+This step selects _Save Project_ from the sidebar. 
 
 ##Action 15: WAIT FOR TEXT ON SCREEN (OCR)
 ![Action15](https://github.com/WhitestownGIS/AutoBackups/assets/147406870/2d77de05-6399-41a7-ab09-641d2a8c81a0)
