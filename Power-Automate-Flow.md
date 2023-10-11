@@ -2,7 +2,7 @@
 
 > This Power Automate flow was created to save regular backups of online layers. It runs an arcpy script within a python notebook, that saves the backup with the current date in the filename. The flow then saves the backup file to a shared OneDrive folder where all backups of this layer will be stored. This flow automatically runs by utilizing Windows Task Scheduler, and AutoIt. For documentation on the automation process, refer to https://github.com/WhitestownGIS/AutoBackups
 
-We utilize two copies of this flow, with slight modifications based on the backup frequency. The weekly and monthly flow have all the same steps, but they point to their respective folders and online layers. This step-by-step description will break down the weekly backup flow, and requires the ArcGIS Pro application and Windows File Explorer. 
+We utilize two copies of this flow, with slight modifications based on the backup frequency. The weekly and monthly flow have all the same steps, but they point to their respective folders and online layers. This step-by-step description will break down the weekly backup flow, and requires the ArcGIS Pro and Windows File Explorer. 
 
 
 ## Action 1: RUN APPLICATION
